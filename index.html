@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny's Studio | Giving Denim a Second Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sunnyLightBlue: '#bae6fd', /* Light blue brand color */
+                        sunnyDarkBlue: '#0369a1',
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'], /* Elegant headers */
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'], /* Clean, pretty body text */
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-neutral-50 text-neutral-800 font-sans antialiased">
+
+    <nav class="bg-sunnyLightBlue text-neutral-900 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="logo.png" alt="Sunny's Studio Logo" class="h-9 w-auto object-contain" onerror="this.src='https://placehold.co/150x50/bae6fd/0f172a?text=Sunny%27s+Studio'"/>
+            </a>
+            <div class="space-x-8 font-medium tracking-wide text-sm">
+                <a href="#mission" class="hover:text-sunnyDarkBlue transition-colors">Our Mission</a>
+                <a href="#products" class="hover:text-sunnyDarkBlue transition-colors">Products</a>
+                <a href="#contact" class="hover:text-sunnyDarkBlue transition-colors">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative h-[85vh] flex items-center justify-center bg-neutral-900 text-white overflow-hidden">
+        <img src="hero-cover.jpg" alt="Denim Background Cover" class="absolute inset-0 w-full h-full object-cover opacity-50" onerror="this.src='https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&q=80&w=1200'"/>
+        
+        <div class="relative z-10 text-center px-4 flex flex-col items-center">
+            <h1 class="text-5xl sm:text-7xl font-serif font-semibold tracking-tight drop-shadow-md mb-4">Sunny's Studio</h1>
+            <p class="text-lg sm:text-xl max-w-md mx-auto font-light tracking-wide italic drop-shadow-md mb-8">Giving rejected denim a beautiful second life.</p>
+            
+            <a href="#mission" class="bg-white text-neutral-900 font-medium tracking-wide text-sm px-8 py-3 rounded-full shadow-lg hover:bg-neutral-100 transition-all transform hover:scale-105">
+                Explore Our Movement
+            </a>
+        </div>
+    </header>
+
+    <section id="mission" class="max-w-3xl mx-auto px-6 py-20 sm:py-28">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl sm:text-4xl font-serif font-normal text-neutral-900">About the Creator</h2>
+            <p class="text-neutral-600 mt-6 leading-relaxed text-base sm:text-lg">
+                Meet Michelle Sun, a 16 year old high school student who noticed a massive disconnect between where people think their donations go and the reality of textile waste. Driven by a passion for sustainability and style, she founded Sunny's Studio to take action.
+            </p>
+        </div>
+
+        <hr class="border-neutral-200 my-12" />
+
+        <div class="space-y-8">
+            <div class="text-center">
+                <h2 class="text-3xl sm:text-4xl font-serif font-normal text-neutral-900 mb-6">Our Mission</h2>
+            </div>
+            
+            <p class="text-neutral-600 leading-relaxed text-base sm:text-lg">
+                Thrift stores are drowning in waste. Every year thrift stores receive billions of pounds of clothes and more than 84 percent of it is rejected, discarded, and thrown right back into the landfill. Global polling shows that 89 percent of citizens want massive action taken against this issue. People desperately want to do the right thing, but they are trapped by systemic barriers.
+            </p>
+            
+            <p class="text-neutral-600 leading-relaxed text-base sm:text-lg">
+                That is the power of Sunny's Studio. We give unwanted denim a second life by transforming thrifted jeans into one of a kind customizable bags. We partnered with MCC Thrift, who donates their leftover, unsold denim to us every single month instead of discarding it. 
+            </p>
+
+            <p class="text-neutral-600 leading-relaxed text-base sm:text-lg">
+                We take those rejected jeans and completely transform them into one of a kind bags. But we do not stop there. We give the user complete creative control. Customers can browse our selection and choose customizable iron on patches to design a bag that is entirely unique to them.
+            </p>
+        </div>
+
+        <div class="mt-16 text-center bg-sky-50 rounded-2xl p-8 sm:p-12 border border-sky-100">
+            <h3 class="text-2xl sm:text-3xl font-serif italic text-sunnyDarkBlue mb-4">"Let's give denim a second life."</h3>
+            <p class="text-neutral-700 font-medium max-w-xl mx-auto text-sm sm:text-base">
+                Sunny’s studio is made for you.
+            </p>
+        </div>
+    </section>
+
+    <section id="products" class="bg-neutral-100 py-20 sm:py-28">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-serif font-normal text-neutral-900">Shop Our Drops</h2>
+                <p class="text-neutral-500 mt-2 text-sm tracking-wide uppercase">Handmade, sustainable, and completely customizable.</p>
+            </div>
+
+            <div class="mb-24">
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-8 border-b border-neutral-200 pb-4">
+                    <div>
+                        <h3 class="text-2xl font-serif font-normal text-neutral-900">Sunny's Recycled Denim Bag</h3>
+                        <p class="text-neutral-600 mt-2 max-w-xl text-sm">Completely handmade and rescued from the thrift store! Each bag is crafted entirely from a pair of generic or custom rejected denim pants or skirts, saving them from the landfill.</p>
+                    </div>
+                    <div class="mt-4 sm:mt-0 text-left sm:text-right">
+                        <span class="text-3xl font-light text-neutral-900">$20</span>
+                        <span class="text-xs text-neutral-500 block font-medium tracking-wider uppercase mt-1">CAD per bag</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                    <a href="mailto:michellee.sunn@gmail.com?subject=Inquiry about Recycled Denim Bag" class="group block bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="aspect-square bg-neutral-200 rounded-lg overflow-hidden mb-2">
+                            <img src="bag1.jpg" alt="Denim Bag View 1" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&q=80&w=300'"/>
+                        </div>
+                        <span class="text-xs text-neutral-500 font-medium block text-center group-hover:text-sunnyDarkBlue transition-colors pt-1">View 1</span>
+                    </a>
+                    <a href="mailto:michellee.sunn@gmail.com?subject=Inquiry about Recycled Denim Bag" class="group block bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="aspect-square bg-neutral-200 rounded-lg overflow-hidden mb-2">
+                            <img src="bag2.jpg" alt="Denim Bag View 2" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&q=80&w=300'"/>
+                        </div>
+                        <span class="text-xs text-neutral-500 font-medium block text-center group-hover:text-sunnyDarkBlue transition-colors pt-1">View 2</span>
+                    </a>
+                    <a href="mailto:michellee.sunn@gmail.com?subject=Inquiry about Recycled Denim Bag" class="group block bg-white p-3 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                        <div class="aspect-square bg-neutral-200 rounded-lg overflow-hidden mb-2">
+                            <img src="bag3.jpg" alt="Denim Bag View 3" class="w-full h-full object-cover group-hover:scale-105 transition-transform" onerror="this.src='https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&q=80&w=300'"/>
+                        </div>
+                        <span class="text-xs text-neutral-500 font-medium block text-center group-hover:text-sunnyDarkBlue transition-colors pt-1">View 3</span>
+                    </a>
+                </div>
+
+                <div class="mt-10 text-center">
+                    <a href="mailto:michellee.sunn@gmail.com?subject=Order: Sunny's Recycled Denim Bag" class="inline-block bg-neutral-900 text-white font-medium tracking-wide text-xs uppercase px-6 py-3 rounded-xl shadow hover:bg-neutral-800 transition-colors">
+                        To purchase, please email michellee.sunn@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex flex-col sm:flex-row sm:justify-between sm:items-end mb-8 border-b border-neutral-200 pb-4">
+                    <div>
+                        <h3 class="text-2xl font-serif font-normal text-neutral-900">Sunny's Patches</h3>
+                        <p class="text-neutral-600 mt-2 max-w-xl text-sm">Customize your own Sunny's denim bag! These fun, unique patches are ready to be ironed on so you can design a style that is entirely unique to you.</p>
+                    </div>
+                    <div class="mt-4 sm:mt-0 text-left sm:text-right">
+                        <span class="text-3xl font-light text-neutral-900">$1</span>
+                        <span class="text-xs text-neutral-500 block font-medium tracking-wider uppercase mt-1">CAD per patch</span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-5
